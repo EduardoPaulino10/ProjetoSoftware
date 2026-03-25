@@ -1,0 +1,50 @@
+dir
+mkdir ProjetoSoftware
+cd ProjetoSoftware
+mkdir Documentos
+mkdir Scripts
+mkdir Recursos
+mkdir Backup
+notepad README.md
+dir
+cd..
+cd Script
+cd Scripts
+cd ProjetoSoftware
+cd Scripts
+mkdir script1.bat
+mkdir script2.bat
+dir
+cd..
+copy README.md .\Documentos
+dir
+cd Documentos
+dir
+cd..
+cd Script
+cd Scripts
+move script2.bat ..\Recursos
+dir
+cd ..
+cd Recursos
+dir
+cd..
+cd Scripts
+ren "script1.bat" "main.bat"
+dir
+cd ..
+rmdir Backup
+dir
+xcopy C:\Users\Eduardo\ProjetoSoftware C:\Users\Eduardo\ProjetoSoftware_Backup /E /I
+xcopy /?
+history > historico.txth
+history > historico.txt
+ history > historico.txth
+doskey /history > historico.txt
+dir
+rmdir historico.txth
+dir
+del /S historico.txth
+dir
+del /S historico.txt
+doskey /history > historico.txt
